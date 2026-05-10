@@ -1,0 +1,15 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Don't commit the downloaded FITS data (multi-GB)
+data/socal_sample/
+data/socal_bulk/
+data/socal_wide/
